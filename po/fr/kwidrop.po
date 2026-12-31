@@ -1,0 +1,1005 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: kwidrop\n"
+"Report-Msgid-Bugs-To: https://example.invalid\n"
+"POT-Creation-Date: 2026-12-30 21:43-0500\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: app/dropdowncontroller.cpp:350
+#, kde-format
+msgctxt "@action"
+msgid "Open/Retract KwiDrop"
+msgstr "Ouvrir / rétracter KwiDrop"
+
+#: app/dropdowncontroller.cpp:369
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Drop-down terminal powered by Kwi"
+msgstr "Terminal déroulant propulsé par Kwi"
+
+#: app/dropdowncontroller.cpp:375 qml/Main.qml:907 qml/Main.qml:1106
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Preferences…"
+msgstr "Préférences…"
+
+#: app/dropdowncontroller.cpp:383
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Quit"
+msgstr "Quitter"
+
+#: app/dropdowncontroller.cpp:586
+#, kde-format
+msgctxt "@item:inlistbox suffix for color schemes created in Kwi"
+msgid " (custom)"
+msgstr " (personnalisé)"
+
+#: app/dropdowncontroller.cpp:599
+#, kde-format
+msgctxt "@item:inlistbox color scheme"
+msgid "System"
+msgstr "Système"
+
+#: app/dropdowncontroller.cpp:606
+#, kde-format
+msgctxt "@item:inlistbox %1 is a color scheme id"
+msgid "%1 (not found)"
+msgstr "%1 (introuvable)"
+
+#: app/main.cpp:29
+#, kde-format
+msgctxt "@title"
+msgid "KwiDrop"
+msgstr "KwiDrop"
+
+#: app/main.cpp:31
+#, kde-format
+msgctxt "@info"
+msgid "Native drop-down terminal powered by Kwi"
+msgstr "Terminal déroulant natif propulsé par Kwi"
+
+#: qml/Main.qml:824 qml/Main.qml:1249
+#, kde-format
+msgctxt "@option:check"
+msgid "Maximize"
+msgstr "Maximiser"
+
+#: qml/Main.qml:831 qml/Main.qml:1256
+#, kde-format
+msgctxt "@option:check"
+msgid "Transparent Background"
+msgstr "Fond transparent"
+
+#: qml/Main.qml:838 qml/Main.qml:1268
+#, kde-format
+msgctxt "@option:check"
+msgid "Keep Open When Focus Is Lost"
+msgstr "Garder ouvert lors de la perte du focus"
+
+#: qml/Main.qml:845 qml/Main.qml:1262
+#, kde-format
+msgctxt "@option:check"
+msgid "Show Scrollbar"
+msgstr "Barre de défilement"
+
+#: qml/Main.qml:851
+#, kde-format
+msgctxt "@title:menu"
+msgid "Layout"
+msgstr "Disposition"
+
+#: qml/Main.qml:855 qml/Main.qml:1224
+#, kde-format
+msgctxt "@option:radio"
+msgid "No Split"
+msgstr "Sans partage"
+
+#: qml/Main.qml:862 qml/Main.qml:1230
+#, kde-format
+msgctxt "@option:radio"
+msgid "Split Left/Right"
+msgstr "Partager gauche/droite"
+
+#: qml/Main.qml:869 qml/Main.qml:1236
+#, kde-format
+msgctxt "@option:radio"
+msgid "Split Top/Bottom"
+msgstr "Partager haut/bas"
+
+#: qml/Main.qml:877 qml/Main.qml:981 qml/Main.qml:1304
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Move Tab to Other Pane"
+msgstr "Déplacer l'onglet vers l'autre volet"
+
+#: qml/Main.qml:883 qml/Main.qml:1242
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Focus Other Pane"
+msgstr "Aller à l'autre volet"
+
+#: qml/Main.qml:895 qml/Main.qml:1085 qml/Main.qml:1138
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "New Tab"
+msgstr "Nouvel onglet"
+
+#: qml/Main.qml:912 qml/Main.qml:1151
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Retract"
+msgstr "Rétracter"
+
+#: qml/Main.qml:917 qml/Main.qml:1156
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Quit KwiDrop"
+msgstr "Quitter KwiDrop"
+
+#: qml/Main.qml:946 qml/Main.qml:1309
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Rename Tab…"
+msgstr "Renommer l'onglet…"
+
+#: qml/Main.qml:952
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Use Automatic Title"
+msgstr "Utiliser le titre automatique"
+
+#: qml/Main.qml:958
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "New Tab Before This One"
+msgstr "Nouvel onglet avant celui-ci"
+
+#: qml/Main.qml:963
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "New Tab After This One"
+msgstr "Nouvel onglet après celui-ci"
+
+#: qml/Main.qml:969 qml/Main.qml:1294
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Move Tab Left"
+msgstr "Déplacer l'onglet à gauche"
+
+#: qml/Main.qml:975 qml/Main.qml:1299
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Move Tab Right"
+msgstr "Déplacer l'onglet à droite"
+
+#: qml/Main.qml:988 qml/Main.qml:1101 qml/Main.qml:1144
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Close Tab"
+msgstr "Fermer l'onglet"
+
+#: qml/Main.qml:1014
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open Link"
+msgstr "Ouvrir le lien"
+
+#: qml/Main.qml:1021
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Link Address"
+msgstr "Copier l'adresse du lien"
+
+#: qml/Main.qml:1032 qml/Main.qml:1166
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy"
+msgstr "Copier"
+
+#: qml/Main.qml:1038 qml/Main.qml:1173
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Paste"
+msgstr "Coller"
+
+#: qml/Main.qml:1043 qml/Main.qml:1179
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Select All"
+msgstr "Tout sélectionner"
+
+#: qml/Main.qml:1049 qml/Main.qml:1185
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Clear Scrollback"
+msgstr "Effacer l'historique"
+
+#: qml/Main.qml:1054 qml/Main.qml:1190
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Reset"
+msgstr "Réinitialiser"
+
+#: qml/Main.qml:1059 qml/Main.qml:1195
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Reset and Clear"
+msgstr "Réinitialiser et effacer"
+
+#: qml/Main.qml:1065
+#, kde-format
+msgctxt "@title:menu"
+msgid "Zoom"
+msgstr "Zoom"
+
+#: qml/Main.qml:1069 qml/Main.qml:1205
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Zoom In"
+msgstr "Zoom avant"
+
+#: qml/Main.qml:1074 qml/Main.qml:1211
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Zoom Out"
+msgstr "Zoom arrière"
+
+#: qml/Main.qml:1079 qml/Main.qml:1217
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Reset Zoom"
+msgstr "Réinitialiser le zoom"
+
+#: qml/Main.qml:1091
+#, kde-format
+msgctxt "@title:menu"
+msgid "Window"
+msgstr "Fenêtre"
+
+#: qml/Main.qml:1135
+#, kde-format
+msgctxt "@title:menu"
+msgid "&File"
+msgstr "&Fichier"
+
+#: qml/Main.qml:1163
+#, kde-format
+msgctxt "@title:menu"
+msgid "&Edit"
+msgstr "É&dition"
+
+#: qml/Main.qml:1202
+#, kde-format
+msgctxt "@title:menu"
+msgid "&View"
+msgstr "&Affichage"
+
+#: qml/Main.qml:1277
+#, kde-format
+msgctxt "@title:menu"
+msgid "&Tabs"
+msgstr "&Onglets"
+
+#: qml/Main.qml:1280
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Next Tab"
+msgstr "Onglet suivant"
+
+#: qml/Main.qml:1287
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Previous Tab"
+msgstr "Onglet précédent"
+
+#: qml/Main.qml:1337
+#, kde-format
+msgctxt "@title:menu"
+msgid "&Settings"
+msgstr "&Configuration"
+
+#: qml/Main.qml:1340
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Configure KwiDrop…"
+msgstr "Configurer KwiDrop…"
+
+#: qml/Main.qml:1377
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Close Tab?"
+msgstr "Fermer l'onglet ?"
+
+#: qml/Main.qml:1378 qml/TerminalTab.qml:105
+#, kde-format
+msgctxt "@action:button"
+msgid "Close Tab"
+msgstr "Fermer l'onglet"
+
+#: qml/Main.qml:1380
+#, kde-format
+msgctxt "@info %1 is a program name"
+msgid "“%1” is still running in this tab. Closing the tab will stop it."
+msgstr ""
+"Le programme « %1 » est toujours en cours d'exécution dans cet onglet. Le "
+"fermer l'arrêtera."
+
+#: qml/Main.qml:1381
+#, kde-format
+msgctxt "@info"
+msgid "A program is still running in this tab. Closing the tab will stop it."
+msgstr ""
+"Un programme est toujours en cours d'exécution dans cet onglet. Le fermer "
+"l'arrêtera."
+
+#: qml/Main.qml:1390
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Quit KwiDrop?"
+msgstr "Quitter KwiDrop ?"
+
+#: qml/Main.qml:1391
+#, kde-format
+msgctxt "@action:button"
+msgid "Quit"
+msgstr "Quitter"
+
+#: qml/Main.qml:1392
+#, kde-format
+msgctxt "@info"
+msgid "A program is still running in one tab. Quitting will stop it."
+msgid_plural "Programs are still running in %1 tabs. Quitting will stop them."
+msgstr[0] "Un onglet exécute encore un programme. Quitter l'arrêtera."
+msgstr[1] "%1 onglets exécutent encore un programme. Quitter les arrêtera."
+
+#: qml/Main.qml:1413
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Paste Multiple Lines?"
+msgstr "Coller plusieurs lignes ?"
+
+#: qml/Main.qml:1418
+#, kde-format
+msgctxt "@action:button"
+msgid "Paste"
+msgstr "Coller"
+
+#: qml/Main.qml:1438
+#, kde-format
+msgctxt "@info"
+msgid "The text to paste contains %1 line. Each line break may run a command."
+msgid_plural ""
+"The text to paste contains %1 lines. Each line break may run a command."
+msgstr[0] ""
+"Le texte à coller contient %1 ligne. Chaque saut de ligne peut exécuter une "
+"commande."
+msgstr[1] ""
+"Le texte à coller contient %1 lignes. Chaque saut de ligne peut exécuter une "
+"commande."
+
+#: qml/SettingsDialog.qml:13
+#, kde-format
+msgctxt "@title:window"
+msgid "KwiDrop Preferences"
+msgstr "Préférences de KwiDrop"
+
+#: qml/SettingsDialog.qml:28
+#, kde-format
+msgctxt "@title:group preferences page"
+msgid "Window"
+msgstr "Fenêtre"
+
+#: qml/SettingsDialog.qml:29
+#, kde-format
+msgctxt "@title:group preferences page"
+msgid "Size"
+msgstr "Taille"
+
+#: qml/SettingsDialog.qml:30
+#, kde-format
+msgctxt "@title:group preferences page"
+msgid "Tabs"
+msgstr "Onglets"
+
+#: qml/SettingsDialog.qml:31
+#, kde-format
+msgctxt "@title:group preferences page"
+msgid "Appearance"
+msgstr "Apparence"
+
+#: qml/SettingsDialog.qml:32
+#, kde-format
+msgctxt "@title:group preferences page"
+msgid "Text"
+msgstr "Texte"
+
+#: qml/SettingsDialog.qml:33
+#, kde-format
+msgctxt "@title:group preferences page"
+msgid "Behavior"
+msgstr "Comportement"
+
+#: qml/SettingsDialog.qml:34
+#, kde-format
+msgctxt "@title:group preferences page"
+msgid "Shortcuts"
+msgstr "Raccourcis"
+
+#: qml/SettingsDialog.qml:69 qml/SettingsDialog.qml:308
+#, kde-format
+msgctxt "@label percentage"
+msgid "%1%"
+msgstr "%1 %"
+
+#: qml/SettingsDialog.qml:112
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Animation:"
+msgstr "Animation :"
+
+#: qml/SettingsDialog.qml:114
+#, kde-format
+msgctxt "@item:inlistbox animation style"
+msgid "Drop-down (like Yakuake)"
+msgstr "Déroulant (façon Yakuake)"
+
+#: qml/SettingsDialog.qml:115
+#, kde-format
+msgctxt "@item:inlistbox animation style"
+msgid "Dynamic island"
+msgstr "Île dynamique"
+
+#: qml/SettingsDialog.qml:123
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Screen edge:"
+msgstr "Bord de l'écran :"
+
+#: qml/SettingsDialog.qml:125
+#, kde-format
+msgctxt "@item:inlistbox screen edge"
+msgid "Top"
+msgstr "Haut"
+
+#: qml/SettingsDialog.qml:126
+#, kde-format
+msgctxt "@item:inlistbox screen edge"
+msgid "Bottom"
+msgstr "Bas"
+
+#: qml/SettingsDialog.qml:127
+#, kde-format
+msgctxt "@item:inlistbox screen edge"
+msgid "Left"
+msgstr "Gauche"
+
+#: qml/SettingsDialog.qml:128
+#, kde-format
+msgctxt "@item:inlistbox screen edge"
+msgid "Right"
+msgstr "Droite"
+
+#: qml/SettingsDialog.qml:136
+#, kde-format
+msgctxt "@label"
+msgid "Screen:"
+msgstr "Écran :"
+
+#: qml/SettingsDialog.qml:137
+#, kde-format
+msgctxt "@option:check"
+msgid "Open on the active screen"
+msgstr "Ouvrir sur l'écran actif"
+
+#: qml/SettingsDialog.qml:143
+#, kde-format
+msgctxt "@label"
+msgid "Panels:"
+msgstr "Panneaux :"
+
+#: qml/SettingsDialog.qml:144
+#, kde-format
+msgctxt "@option:check"
+msgid "Do not cover panels and docks"
+msgstr "Ne pas recouvrir les panneaux et les docks"
+
+#: qml/SettingsDialog.qml:150
+#, kde-format
+msgctxt "@label"
+msgid "Focus:"
+msgstr "Focus :"
+
+#: qml/SettingsDialog.qml:151
+#, kde-format
+msgctxt "@option:check"
+msgid "Keep open when focus is lost"
+msgstr "Garder ouvert lors de la perte de focus"
+
+#: qml/SettingsDialog.qml:157
+#, kde-format
+msgctxt "@option:check"
+msgid "Retract with the Escape key"
+msgstr "Rétracter avec la touche Échap"
+
+#: qml/SettingsDialog.qml:167
+#, kde-format
+msgctxt "@label"
+msgid "Global menu:"
+msgstr "Menu global :"
+
+#: qml/SettingsDialog.qml:168
+#, kde-format
+msgctxt "@option:check"
+msgid "Show the menu in the global menu"
+msgstr "Afficher le menu dans le menu global"
+
+#: qml/SettingsDialog.qml:174
+#, kde-format
+msgctxt "@info"
+msgid ""
+"KwiDrop then uses a regular application window, which appears in the task "
+"manager while it is open."
+msgstr ""
+"KwiDrop utilise alors une fenêtre d'application ordinaire, qui apparaît dans "
+"le gestionnaire de tâches tant qu'elle est ouverte."
+
+#: qml/SettingsDialog.qml:181
+#, kde-format
+msgctxt "@info"
+msgid "This change takes effect the next time KwiDrop starts."
+msgstr "Ce changement prendra effet au prochain démarrage de KwiDrop."
+
+#: qml/SettingsDialog.qml:185
+#, kde-format
+msgctxt "@label"
+msgid "Global shortcut:"
+msgstr "Raccourci global :"
+
+#: qml/SettingsDialog.qml:189
+#, kde-format
+msgctxt "@info"
+msgid ""
+"F12 by default. Change it in System Settings → Keyboard → Shortcuts → "
+"KwiDrop."
+msgstr ""
+"F12 par défaut. Modifiable dans Configuration du système → Clavier → "
+"Raccourcis → KwiDrop."
+
+#: qml/SettingsDialog.qml:196
+#, kde-format
+msgctxt "@label:slider"
+msgid "Width:"
+msgstr "Largeur :"
+
+#: qml/SettingsDialog.qml:203
+#, kde-format
+msgctxt "@label:slider"
+msgid "Height:"
+msgstr "Hauteur :"
+
+#: qml/SettingsDialog.qml:210
+#, kde-format
+msgctxt "@label"
+msgid "Maximize:"
+msgstr "Maximiser :"
+
+#: qml/SettingsDialog.qml:211
+#, kde-format
+msgctxt "@option:check"
+msgid "Fill the whole available area (F11)"
+msgstr "Occuper toute la zone disponible (F11)"
+
+#: qml/SettingsDialog.qml:217
+#, kde-format
+msgctxt "@info"
+msgid ""
+"You can also drag the edge of the window, or use Alt+Shift and the arrow "
+"keys."
+msgstr ""
+"Vous pouvez aussi tirer le bord de la fenêtre, ou utiliser Alt+Maj et les "
+"flèches."
+
+#: qml/SettingsDialog.qml:224
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Tab bar:"
+msgstr "Barre d'onglets :"
+
+#: qml/SettingsDialog.qml:226
+#, kde-format
+msgctxt "@item:inlistbox tab bar position"
+msgid "Bottom"
+msgstr "En bas"
+
+#: qml/SettingsDialog.qml:227
+#, kde-format
+msgctxt "@item:inlistbox tab bar position"
+msgid "Top"
+msgstr "En haut"
+
+#: qml/SettingsDialog.qml:235
+#, kde-format
+msgctxt "@option:check"
+msgid "Hide when there is only one tab"
+msgstr "Masquer si un seul onglet"
+
+#: qml/SettingsDialog.qml:241
+#, kde-format
+msgctxt "@label"
+msgid "Tabs:"
+msgstr "Onglets :"
+
+#: qml/SettingsDialog.qml:242
+#, kde-format
+msgctxt "@option:check"
+msgid "Expand tabs to fill the tab bar"
+msgstr "Élargir les onglets pour remplir la barre"
+
+#: qml/SettingsDialog.qml:248
+#, kde-format
+msgctxt "@option:check"
+msgid "Show keyboard shortcuts (Alt+1…) in tabs"
+msgstr "Afficher les raccourcis clavier (Alt+1…) dans les onglets"
+
+#: qml/SettingsDialog.qml:254
+#, kde-format
+msgctxt "@label"
+msgid "Session:"
+msgstr "Session :"
+
+#: qml/SettingsDialog.qml:255
+#, kde-format
+msgctxt "@option:check"
+msgid "Restore tabs at startup"
+msgstr "Restaurer les onglets au démarrage"
+
+#: qml/SettingsDialog.qml:261
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Folders, custom titles and split layout are restored; running programs are "
+"not."
+msgstr ""
+"Les dossiers, les titres personnalisés et le partage de l'écran sont "
+"restaurés ; les programmes en cours ne le sont pas."
+
+#: qml/SettingsDialog.qml:265
+#, kde-format
+msgctxt "@label"
+msgid "Closing:"
+msgstr "Fermeture :"
+
+#: qml/SettingsDialog.qml:266
+#, kde-format
+msgctxt "@option:check"
+msgid "Confirm when a program is still running"
+msgstr "Confirmer si un programme est en cours"
+
+#: qml/SettingsDialog.qml:275
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Color scheme:"
+msgstr "Jeu de couleurs :"
+
+#: qml/SettingsDialog.qml:291
+#, kde-format
+msgctxt "@label"
+msgid "Background:"
+msgstr "Fond :"
+
+#: qml/SettingsDialog.qml:292
+#, kde-format
+msgctxt "@option:check"
+msgid "Transparent background"
+msgstr "Fond transparent"
+
+#: qml/SettingsDialog.qml:298
+#, kde-format
+msgctxt "@label:slider"
+msgid "Background opacity:"
+msgstr "Opacité du fond :"
+
+#: qml/SettingsDialog.qml:314
+#, kde-format
+msgctxt "@label"
+msgid "Background blur:"
+msgstr "Flou d'arrière-plan :"
+
+#: qml/SettingsDialog.qml:316
+#, kde-format
+msgctxt "@option:check"
+msgid "Blur behind (when opacity is below 100%)"
+msgstr "Activer le flou (si opacité < 100 %)"
+
+#: qml/SettingsDialog.qml:322
+#, kde-format
+msgctxt "@label"
+msgid "Scrollbar:"
+msgstr "Barre de défilement :"
+
+#: qml/SettingsDialog.qml:323
+#, kde-format
+msgctxt "@option:check"
+msgid "Show to the right of the terminal"
+msgstr "Afficher à droite du terminal"
+
+#: qml/SettingsDialog.qml:332
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Font:"
+msgstr "Police :"
+
+#: qml/SettingsDialog.qml:350
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Empty: the system fixed-width font"
+msgstr "Vide : police à chasse fixe du système"
+
+#: qml/SettingsDialog.qml:357
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Use the system font"
+msgstr "Utiliser la police système"
+
+#: qml/SettingsDialog.qml:363
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Font size:"
+msgstr "Taille de police :"
+
+#: qml/SettingsDialog.qml:370 qml/SettingsDialog.qml:371
+#, kde-format
+msgctxt "@item:inlistbox automatic font size"
+msgid "Auto"
+msgstr "Auto"
+
+#: qml/SettingsDialog.qml:370
+#, kde-format
+msgctxt "@item:inlistbox font size in points"
+msgid "%1 pt"
+msgstr "%1 pt"
+
+#: qml/SettingsDialog.qml:376
+#, kde-format
+msgctxt "@label"
+msgid "Bold text:"
+msgstr "Texte en gras :"
+
+#: qml/SettingsDialog.qml:377
+#, kde-format
+msgctxt "@option:check"
+msgid "Use bold font"
+msgstr "Utiliser la police grasse"
+
+#: qml/SettingsDialog.qml:383
+#, kde-format
+msgctxt "@option:check"
+msgid "Use bright colors for bold text"
+msgstr "Couleurs vives pour le texte en gras"
+
+#: qml/SettingsDialog.qml:389
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Cursor style:"
+msgstr "Style du curseur :"
+
+#: qml/SettingsDialog.qml:391
+#, kde-format
+msgctxt "@item:inlistbox cursor style"
+msgid "Block"
+msgstr "Bloc"
+
+#: qml/SettingsDialog.qml:392
+#, kde-format
+msgctxt "@item:inlistbox cursor style"
+msgid "Beam"
+msgstr "Barre verticale"
+
+#: qml/SettingsDialog.qml:393
+#, kde-format
+msgctxt "@item:inlistbox cursor style"
+msgid "Underline"
+msgstr "Souligné"
+
+#: qml/SettingsDialog.qml:401
+#, kde-format
+msgctxt "@label"
+msgid "Blinking:"
+msgstr "Clignotement :"
+
+#: qml/SettingsDialog.qml:402
+#, kde-format
+msgctxt "@option:check"
+msgid "Blink the cursor"
+msgstr "Faire clignoter le curseur"
+
+#: qml/SettingsDialog.qml:411
+#, kde-format
+msgctxt "@label"
+msgid "Selection:"
+msgstr "Sélection :"
+
+#: qml/SettingsDialog.qml:412
+#, kde-format
+msgctxt "@option:check"
+msgid "Copy selected text automatically"
+msgstr "Copier automatiquement lors de la sélection"
+
+#: qml/SettingsDialog.qml:418
+#, kde-format
+msgctxt "@label"
+msgid "Pasting:"
+msgstr "Collage :"
+
+#: qml/SettingsDialog.qml:419
+#, kde-format
+msgctxt "@option:check"
+msgid "Confirm before pasting multiple lines"
+msgstr "Confirmer avant de coller plusieurs lignes"
+
+#: qml/SettingsDialog.qml:425
+#, kde-format
+msgctxt "@label"
+msgid "Links:"
+msgstr "Liens :"
+
+#: qml/SettingsDialog.qml:426
+#, kde-format
+msgctxt "@option:check"
+msgid "Require Ctrl+click to open links"
+msgstr "Exiger Ctrl + clic pour ouvrir les liens"
+
+#: qml/SettingsDialog.qml:445
+#, kde-format
+msgctxt "@label shortcut"
+msgid "Show or retract KwiDrop"
+msgstr "Ouvrir ou rétracter KwiDrop"
+
+#: qml/SettingsDialog.qml:445
+#, kde-format
+msgctxt "@label shortcut keys"
+msgid "F12 (global)"
+msgstr "F12 (global)"
+
+#: qml/SettingsDialog.qml:446
+#, kde-format
+msgctxt "@label shortcut"
+msgid "New tab"
+msgstr "Nouvel onglet"
+
+#: qml/SettingsDialog.qml:447
+#, kde-format
+msgctxt "@label shortcut"
+msgid "Close tab"
+msgstr "Fermer l'onglet"
+
+#: qml/SettingsDialog.qml:448
+#, kde-format
+msgctxt "@label shortcut"
+msgid "Next / previous tab"
+msgstr "Onglet suivant / précédent"
+
+#: qml/SettingsDialog.qml:449
+#, kde-format
+msgctxt "@label shortcut"
+msgid "Go to tab 1…10"
+msgstr "Aller à l'onglet 1…10"
+
+#: qml/SettingsDialog.qml:450
+#, kde-format
+msgctxt "@label shortcut"
+msgid "Move tab"
+msgstr "Déplacer l'onglet"
+
+#: qml/SettingsDialog.qml:451
+#, kde-format
+msgctxt "@label shortcut"
+msgid "Rename tab"
+msgstr "Renommer l'onglet"
+
+#: qml/SettingsDialog.qml:451
+#, kde-format
+msgctxt "@label shortcut keys"
+msgid "Double-click the tab"
+msgstr "Double-clic sur l'onglet"
+
+#: qml/SettingsDialog.qml:452
+#, kde-format
+msgctxt "@label shortcut"
+msgid "Focus other pane"
+msgstr "Aller à l'autre volet"
+
+#: qml/SettingsDialog.qml:453
+#, kde-format
+msgctxt "@label shortcut"
+msgid "Copy / paste"
+msgstr "Copier / coller"
+
+#: qml/SettingsDialog.qml:454
+#, kde-format
+msgctxt "@label shortcut"
+msgid "Zoom"
+msgstr "Zoom"
+
+#: qml/SettingsDialog.qml:455
+#, kde-format
+msgctxt "@label shortcut"
+msgid "Maximize"
+msgstr "Maximiser"
+
+#: qml/SettingsDialog.qml:456
+#, kde-format
+msgctxt "@label shortcut"
+msgid "Resize the window"
+msgstr "Redimensionner la fenêtre"
+
+#: qml/SettingsDialog.qml:456
+#, kde-format
+msgctxt "@label shortcut keys"
+msgid "Alt+Shift+arrow keys"
+msgstr "Alt+Maj+flèches"
+
+#: qml/SettingsDialog.qml:457
+#, kde-format
+msgctxt "@label shortcut"
+msgid "Retract"
+msgstr "Rétracter"
+
+#: qml/SettingsDialog.qml:457
+#, kde-format
+msgctxt "@label shortcut keys"
+msgid "Escape (if enabled)"
+msgstr "Échap (si activé)"
+
+#: qml/TerminalPane.qml:286
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Close Tab"
+msgstr "Fermer l'onglet"
+
+#: qml/TerminalPane.qml:332
+#, kde-format
+msgctxt "@action:button"
+msgid "New Tab"
+msgstr "Nouvel onglet"
+
+#: qml/TerminalPane.qml:334
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "New Tab (Ctrl+Shift+T)"
+msgstr "Nouvel onglet (Ctrl+Maj+T)"
+
+#: qml/TerminalPane.qml:344
+#, kde-format
+msgctxt "@action:button"
+msgid "All Tabs"
+msgstr "Tous les onglets"
+
+#: qml/TerminalPane.qml:384
+#, kde-format
+msgctxt "@action:button"
+msgid "Main Menu"
+msgstr "Menu principal"
+
+#: qml/TerminalTab.qml:26
+#, kde-format
+msgctxt "@title:tab"
+msgid "Error"
+msgstr "Erreur"
+
+#: qml/TerminalTab.qml:31
+#, kde-format
+msgctxt "@title:tab default tab title"
+msgid "Terminal"
+msgstr "Terminal"
+
+#: qml/TerminalTab.qml:101
+#, kde-format
+msgctxt "@info"
+msgid "Could not start the shell"
+msgstr "Impossible de lancer le shell"

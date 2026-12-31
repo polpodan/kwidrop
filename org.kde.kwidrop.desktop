@@ -1,0 +1,17 @@
+[Desktop Entry]
+Name=KwiDrop
+Comment=Native drop-down terminal powered by Kwi
+Comment[fr]=Terminal déroulant natif propulsé par Kwi
+GenericName=Drop-down Terminal
+GenericName[fr]=Terminal déroulant
+Exec=kwidrop
+Icon=org.kde.kwi
+Type=Application
+Terminal=false
+StartupNotify=false
+Categories=System;TerminalEmulator;Qt;KDE;
+Keywords=terminal;shell;dropdown;yakuake;kwi;
+Keywords[fr]=terminal;shell;console;déroulant;yakuake;kwi;
+SingleMainWindow=true
+X-DBUS-StartupType=Unique
+X-DBUS-ServiceName=org.kde.kwidrop
